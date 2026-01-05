@@ -1,0 +1,17 @@
+# SMTP Email Configuration Example
+# Copy these to your environment variables or create a .env file
+
+# SMTP Server Settings (Gmail example)
+SMTP_SERVER=smtp.gmail.com
+SMTP_PORT=587
+
+# Your email credentials
+SMTP_USERNAME=your-email@gmail.com
+SMTP_PASSWORD=your-app-password
+SMTP_FROM_EMAIL=your-email@gmail.com
+
+# Default recipient emails (comma-separated)
+# These emails will always receive alerts
+# Additional emails can be provided via API requests
+DEFAULT_RECIPIENT_EMAILS=admin@example.com,caretaker@example.com
+
